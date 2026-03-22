@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dylan Call Flow Map</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+.container {
+  width: 100%;
+  padding: 20px;
+}
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.box {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  width: 18%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.box h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+.flow {
+  text-align: center;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.split {
+  display: flex;
+  gap: 10px;
+}
+.path {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+}
+.price { background: #d64545; }
+.coverage { background: #2e6ddf; }
+.home { background: #2fa36b; }
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.small {
+  font-size: 12px;
+  margin-top: 8px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="title">🧠 DYLAN’S CALL FLOW SYSTEM</div>
+
+<div class="row">
+  <div class="box">
+    <h3>OPEN</h3>
+    “I’ll ask a few questions, review coverage, and see if anything needs improvement — fair?”
+  </div>
+
+  <div class="box">
+    <h3>DISCOVERY</h3>
+    What’s got you shopping?<br>
+    Price or coverage?<br>
+    Last review?<br>
+    Set up correctly?
+  </div>
+
+  <div class="box">
+    <h3>FIND GAP</h3>
+    ✔ Coverage<br>
+    ✔ Awareness<br>
+    ✔ Structure<br>
+    ✔ Service
+    <div class="small">“That’s actually really common.”</div>
+  </div>
+
+  <div class="box">
+    <h3>FRAME</h3>
+    “I’ll make sure there are no gaps and everything is tightened up.”
+  </div>
+
+  <div class="box">
+    <h3>COVERAGE</h3>
+    1-line explanations only<br><br>
+    Tie back to gap
+  </div>
+</div>
+
+<div class="flow">⬇️ SELECT PATH ⬇️</div>
+
+<div class="split">
+
+  <div class="path price">
+    <h3>💰 PRICE PATH</h3>
+    Reframe:<br>
+    “Cheapest or done right?”<br><br>
+    Focus: FIND PROBLEM<br><br>
+    “Saving now can cost more later”<br><br>
+    Close:<br>
+    “Let’s set this up correctly”
+  </div>
+
+  <div class="path coverage">
+    <h3>🛡️ COVERAGE PATH</h3>
+    Lock early:<br>
+    “Even if not cheapest — fair?”<br><br>
+    Reinforce value<br><br>
+    “This is what you wanted”<br><br>
+    Close FAST
+  </div>
+
+  <div class="path home">
+    <h3>🏡 NEW HOME</h3>
+    “When’s closing?”<br><br>
+    Focus: NO DELAYS<br><br>
+    “Make sure nothing holds it up”<br><br>
+    Close:<br>
+    “Let’s get this ready”
+  </div>
+
+</div>
+
+<div class="flow">⬇️ ALL PATHS MERGE ⬇️</div>
+
+<div class="row">
+  <div class="box">
+    <h3>PRICE</h3>
+    “Stronger setup…”<br>
+    (pause)<br>
+    “$___ higher annually”
+  </div>
+
+  <div class="box">
+    <h3>BUY SIGNAL</h3>
+    “Makes sense”<br>
+    “I see value”<br>
+    “Sounds better”
+  </div>
+
+  <div class="box">
+    <h3>CLOSE</h3>
+    “Perfect.”<br>
+    “That’s exactly what I wanted to make sure of.”<br>
+    “So here’s what we do next…”
+  </div>
+
+  <div class="box">
+    <h3>PAYMENT</h3>
+    “Let’s get this set up.”<br>
+    “Best account to use?”
+  </div>
+
+  <div class="box">
+    <h3>POST CLOSE</h3>
+    “You’re all set.”<br>
+    “I’ll send everything.”<br>
+    “I’m your contact.”
+  </div>
+</div>
+
+<div class="footer">
+🔥 RULE: WHEN THEY AGREE → CLOSE IMMEDIATELY
+</div>
+
+</div>
+</body>
+</html>
